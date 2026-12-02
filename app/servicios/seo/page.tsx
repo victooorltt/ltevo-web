@@ -13,6 +13,7 @@ const schema = servicePageSchema({
   description,
   serviceType: "Agencia SEO, posicionamiento web orgánico y SEO local",
   subjectOf: [
+    { name: "SEO Local en Asturias: Guía para Dominar Google Maps y tu Ciudad", path: "/blog/seo-local-asturias-guia" },
     { name: "Auditoría SEO en Asturias: Precios, Qué Incluye y Cómo Pedirla", path: "/blog/auditoria-seo-asturias-precios" },
     { name: "Por Qué mi Web no Aparece en Google (y Cómo Solucionarlo)", path: "/blog/por-que-mi-web-no-aparece-en-google" },
     { name: "Qué es el SEO y Para Qué Sirve Realmente (Guía 2026)", path: "/blog/que-es-el-seo" },
