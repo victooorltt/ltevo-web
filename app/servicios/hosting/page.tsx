@@ -15,6 +15,7 @@ const schema = servicePageSchema({
   description,
   serviceType: "Hosting gestionado y alojamiento web para empresas",
   subjectOf: [
+    { name: "Hosting gestionado para empresas frente a servidor propio", path: "/blog/hosting-gestionado-vs-servidor" },
     { name: "Qué incluye el mantenimiento web y cómo elegir plan", path: "/blog/que-incluye-mantenimiento-web" },
     { name: "Qué es el Crawl Budget y Cómo Optimizarlo en tu Web", path: "/blog/que-es-el-crawl-budget" },
     { name: "PrestaShop vs WooCommerce: Cuál Elegir para tu Tienda Online", path: "/blog/prestashop-vs-woocommerce" },
